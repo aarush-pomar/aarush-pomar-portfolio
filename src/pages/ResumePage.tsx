@@ -135,7 +135,7 @@ const PAGES: { label: string; content: ReactNode }[] = [
             <div>
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
                 <p className="font-semibold text-[#0C0C0C]">University of Minnesota</p>
-                <p className="whitespace-nowrap text-sm text-[#0C0C0C]/60">09/2021-06/2026</p>
+                <p className="whitespace-nowrap text-sm text-[#0C0C0C]/60">09/2021-05/2026</p>
               </div>
               <p className="mt-1">
                 <RLink href="https://cse.umn.edu/mathcep/university-minnesota-talented-youth-mathematics-program-umtymp">
@@ -251,7 +251,7 @@ const PAGES: { label: string; content: ReactNode }[] = [
                   <RLink href="https://docs.google.com/document/d/199KlgIQp-x69IFVnZp48lWV0Z60h8XHKuD_T2dJtKTs/edit">Econ Club</RLink>
                 ),
                 org: 'President & Founder',
-                dates: '01/2025-Present',
+                dates: '01/2026-Present',
                 bullets: [
                   'Founded and lead a club of 65+ active members focused on economic literacy',
                   <>
@@ -277,7 +277,7 @@ const PAGES: { label: string; content: ReactNode }[] = [
               },
               {
                 title: <RLink href="https://www.instagram.com/mtkadsu/">Desi Student Union</RLink>,
-                org: 'Officer',
+                org: 'Officer/Advocate',
                 dates: '09/2023-Present',
                 bullets: [
                   'Plan joint events uniting 150 students across Desi, Hispanic, and Asian Student Union',
@@ -306,7 +306,7 @@ const PAGES: { label: string; content: ReactNode }[] = [
               {
                 title: <RLink href="/entrepreneurship">pomar.blendz</RLink>,
                 org: 'Founder & Freelance Barber',
-                dates: '10/2024-Present',
+                dates: '10/2023-Present',
                 bullets: [
                   'Barbering social enterprise: 550+ cuts for 150+ recurring clients; ~$10K revenue',
                   <>
@@ -314,9 +314,19 @@ const PAGES: { label: string; content: ReactNode }[] = [
                     <RLink href="https://www.instagram.com/pomar.blendz/reels/">7.5K views per reel</RLink>
                   </>,
                   <>
-                    Donations support <RLink href="https://borgenproject.org/">The Borgen Project</RLink> and{' '}
+                    Earnings support <RLink href="https://borgenproject.org/">The Borgen Project</RLink> and{' '}
                     <RLink href="https://www.theremedyproj.org/">The Remedy Project</RLink>
                   </>,
+                ],
+              },
+              {
+                title: 'Keraunos Capital',
+                org: 'Junior Investment Intern',
+                dates: '10/2024-Present',
+                bullets: [
+                  'Assist $200K+ concentrated healthcare equity fund focused on biotechnology',
+                  'Build rNPV and scenario-based valuations: clinical data, regulatory pathways, catalysts, financing needs',
+                  'Support analysts in diligence, presentations, portfolio construction, sizing, and risk oversight',
                 ],
               },
               {
@@ -395,7 +405,7 @@ const PAGES: { label: string; content: ReactNode }[] = [
             </li>
             <li>
               <DatedLine dates="03/2024-Present">
-                <RLink href="https://www.tiktok.com/@movievault_231">TikTok</RLink> - Content Creator (1.1K Followers)
+                <RLink href="https://www.tiktok.com/@movievault_231">TikTok</RLink> - Content Creator (4.85 M Views; 1.1K Followers; 441.4K Likes)
               </DatedLine>
             </li>
             <li>

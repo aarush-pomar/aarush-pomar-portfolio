@@ -322,7 +322,7 @@ const PAGES: { label: string; content: ReactNode }[] = [
               {
                 title: 'Keraunos Capital',
                 org: 'Junior Investment Intern',
-                dates: '10/2024-Present',
+                dates: '10/2026-Present',
                 bullets: [
                   'Assist $200K+ concentrated healthcare equity fund focused on biotechnology',
                   'Build rNPV and scenario-based valuations: clinical data, regulatory pathways, catalysts, financing needs',

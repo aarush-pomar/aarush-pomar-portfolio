@@ -51,18 +51,21 @@ const ENTRIES: ResearchEntry[] = [
     ),
     abstract: [
       <>
-        This study examines how concerns about immigration enforcement may affect small
-        businesses in Minneapolis communities affected by Operation Metro Surge. It asks whether
-        customers avoiding commercial spaces and changes in worker availability are linked to
-        shifts in customer traffic, revenue, staffing, and operating hours.
+        This study examines how heightened interior immigration enforcement may affect the
+        financial behavior of small businesses in Minneapolis, Minnesota. Using an original
+        dataset of 392 small businesses across commercial corridors affected by Operation Metro
+        Surge, it asks how enforcement activity, local consumption, and business adaptation are
+        linked.
       </>,
       <>
-        The research also explores how business owners respond to financial uncertainty,
-        including using savings or credit, adjusting staffing, and seeking community support.
-        Drawing on existing economic research and public reporting, it connects broader estimates
-        of economic disruption with questions about individual businesses and their
-        owners&rsquo; decisions. The focus is on how fear of enforcement may influence local
-        economic activity and the choices businesses make to stay open.
+        The research also explores how business owners respond when customer traffic falls and
+        worker availability changes, including adjusting operating hours, changing distribution
+        methods, substituting family labor, and using household savings or credit to meet business
+        obligations. Drawing on evidence from individual businesses, it connects broader
+        estimates of revenue losses and closures with the choices owners make to stay open. The
+        focus is on how enforcement may influence local economic activity beyond businesses
+        directly subject to enforcement actions, particularly for households whose financial
+        well-being is closely tied to small business ownership.
       </>,
     ],
   },
